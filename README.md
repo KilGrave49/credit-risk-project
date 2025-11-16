@@ -13,7 +13,7 @@ The objective is to classify applicants as "Good" (low risk) or "Bad" (high risk
 * Jupyter Notebook in VS Code
 
 ## 📈 Model
-I used a Logistic Regression model which achieved an accuracy of [**Your Accuracy Here**]%.
+I used a Logistic Regression model which achieved an accuracy of 72%.
 
 ## 📂 How to Run
 1.  Clone the repository.
